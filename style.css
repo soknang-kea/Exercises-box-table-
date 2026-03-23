@@ -1,19 +1,8 @@
-table{
-    width: 60%;
-    border-collapse: collapse;
-    font-weight: bold;
-    font-family: sans-serif;
-}
-th{
-    
-    background-color: #427fef;
-    color: white;
-}
-th, td{
-    border-bottom: 1px solid  #c4dcf3;
-    padding: 10px;
-    text-align: left;
-}
-tr:nth-child(odd){
-    background-color: #eef7ff ;
+.box{
+    border-radius: 20px;
+    height: 300px;
+    width: 300px;
+    background-color: tomato;
+    margin: 50px 100px;
+    box-shadow: 15px 15px lightgray;
 }
